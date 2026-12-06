@@ -1,1 +1,1 @@
-# Plateforme universitaire des apprenants
+# Plateforme de gestion académique des apprenants
