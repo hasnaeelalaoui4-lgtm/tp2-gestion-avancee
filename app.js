@@ -24,3 +24,4 @@ function supprimerapprenant(bouton) {
     bouton.parentElement.remove();
 }
 // Recherche d'un apprenant par son nom
+// Commit de test pour exercice revert
